@@ -1,3 +1,9 @@
+# Install conda on Windows
+
+Download `https://repo.anaconda.com/archive/Anaconda3-2020.07-Windows-x86_64.exe` and install it.
+
+Run `Anaconda Prompt`.
+
 # Install conda on Linux
 
 ```
@@ -25,9 +31,11 @@ conda activate
 
 In order to have an 'isolated' installation, we suggest creating a new conda environment.
 
+Note for Windows User:
 
-
-
+* for setting variables do `set NAME=VALUE` (instead of `NAME=VALUE`)
+* for variable expansion use `%NAME%` (instead of `$NAME`)
+  
  1. Use the terminal or an `Anaconda Prompt` for the following steps:
 
 ```
@@ -42,7 +50,7 @@ ENV_NAME=myenv
 PYTHON_VERSION=3.6
 ```
 
-3. Create the conda environment:
+3. Create a conda environment:
 
 ```
 conda create -n $ENV_NAME python=$PYTHON_VERSION
@@ -60,7 +68,7 @@ conda activate $ENV_NAME
 conda install --name $ENV_NAME  -y --channel visus openvisus
 ```
 
-6. Configure openvisus (i.e. install additional packages):
+6. Configure OpenVisus (i.e. install additional packages):
 
 ```
 # IMPORTANT trick to avoid problems with other pip packages installed in ~/.local (see https://github.com/conda/conda/issues/7173)
@@ -72,7 +80,7 @@ conda install --name $ENV_NAME  -y conda
 7. Test database part:
 
 ```
-python -m OpenVisus configure || true
+python -m OpenVisus configure #just ignore segmentation fault error on some Linux distributions
 python -c "from OpenVisus import *"
 ```
 
