@@ -76,7 +76,7 @@ python -m OpenVisus configure || true
 python -c "from OpenVisus import *"
 ```
 
-8. Test database part:
+8. Test viewer part:
 
 ```
 python -m OpenVisus viewer
