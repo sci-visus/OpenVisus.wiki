@@ -1,6 +1,6 @@
 # Install conda on Windows
 
-Download `https://repo.anaconda.com/archive/Anaconda3-2020.07-Windows-x86_64.exe` and install it.
+Download [Anaconda](https://repo.anaconda.com/archive/Anaconda3-2020.07-Windows-x86_64.exe) and install it.
 
 Run `Anaconda Prompt`.
 
