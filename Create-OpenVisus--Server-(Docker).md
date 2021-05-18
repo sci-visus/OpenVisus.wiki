@@ -1,3 +1,5 @@
+![[images/diagram.png]]
+
 Create a dataset directory that will be used as a storage space to publish data:
 
 ```
