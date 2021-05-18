@@ -20,7 +20,7 @@ rm -f 2kbit1.zip
 Create a `visus.config` file to publish the new dataset (NOTE the prefix `/datasets` is the internal path used by Docker to mount $DATASETS):
 
 ```
-cat <<EOF > $DATASETS/datasets.conf
+cat <<EOF > $DATASETS/datasets.config
 <visus>
   <datasets>
     <dataset name="2kbit1" url="/datasets/2kbit1/visus.idx" />
